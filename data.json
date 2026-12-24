@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:09:44.667Z",
+  "updatedAt": "2026-12-24T06:01:26.664Z",
   "members": [
     {
       "username": "MistleCrow",
@@ -2322,7 +2322,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1249.05142,
+          "value": 1249.17147,
           "level": null
         },
         "ehb": {
@@ -2330,7 +2330,7 @@
           "level": null
         },
         "overall": {
-          "value": 280923631,
+          "value": 280942204,
           "level": 2270
         },
         "attack": {
@@ -2374,7 +2374,7 @@
           "level": 99
         },
         "fishing": {
-          "value": 7860747,
+          "value": 7879320,
           "level": 93
         },
         "firemaking": {
@@ -2785,23 +2785,23 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 669.32953,
+          "value": 670.68244,
           "level": null
         },
         "ehb": {
-          "value": 109.45021,
+          "value": 109.67748,
           "level": null
         },
         "overall": {
-          "value": 124411661,
-          "level": 2100
+          "value": 124821001,
+          "level": 2101
         },
         "attack": {
-          "value": 7130725,
+          "value": 7133389,
           "level": 92
         },
         "defence": {
-          "value": 6353358,
+          "value": 6355856,
           "level": 91
         },
         "strength": {
@@ -2809,7 +2809,7 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 14253505,
+          "value": 14257723,
           "level": 99
         },
         "ranged": {
@@ -2821,12 +2821,12 @@
           "level": 82
         },
         "magic": {
-          "value": 6613221,
+          "value": 6622391,
           "level": 92
         },
         "cooking": {
-          "value": 4715428,
-          "level": 88
+          "value": 4906848,
+          "level": 89
         },
         "woodcutting": {
           "value": 3854049,
@@ -2841,11 +2841,11 @@
           "level": 86
         },
         "firemaking": {
-          "value": 3968707,
+          "value": 3972082,
           "level": 86
         },
         "crafting": {
-          "value": 3704558,
+          "value": 3894778,
           "level": 86
         },
         "smithing": {
@@ -2853,7 +2853,7 @@
           "level": 80
         },
         "mining": {
-          "value": 3373779,
+          "value": 3379554,
           "level": 85
         },
         "herblore": {
@@ -2973,7 +2973,7 @@
           "level": null
         },
         "barrows_chests": {
-          "value": 330,
+          "value": 335,
           "level": null
         },
         "brutus": {
@@ -3711,43 +3711,43 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 96.97238000000002,
+          "value": 98.38135,
           "level": null
         },
         "ehb": {
-          "value": 18.9184,
+          "value": 19.18867,
           "level": null
         },
         "overall": {
-          "value": 22832416,
-          "level": 1593
+          "value": 23115028,
+          "level": 1600
         },
         "attack": {
-          "value": 1215747,
+          "value": 1220874,
           "level": 75
         },
         "defence": {
-          "value": 1215728,
+          "value": 1216876,
           "level": 75
         },
         "strength": {
-          "value": 5540482,
+          "value": 5546839,
           "level": 90
         },
         "hitpoints": {
-          "value": 3736819,
+          "value": 3755347,
           "level": 86
         },
         "ranged": {
-          "value": 1311943,
-          "level": 75
+          "value": 1382301,
+          "level": 76
         },
         "prayer": {
           "value": 744598,
           "level": 70
         },
         "magic": {
-          "value": 2288202,
+          "value": 2308678,
           "level": 81
         },
         "cooking": {
@@ -3771,47 +3771,47 @@
           "level": 58
         },
         "crafting": {
-          "value": 298317,
-          "level": 60
+          "value": 391897,
+          "level": 63
         },
         "smithing": {
-          "value": 215138,
+          "value": 215151,
           "level": 57
         },
         "mining": {
-          "value": 371865,
+          "value": 375449,
           "level": 63
         },
         "herblore": {
-          "value": 404014,
-          "level": 63
+          "value": 407190,
+          "level": 64
         },
         "agility": {
-          "value": 810392,
-          "level": 70
+          "value": 860427,
+          "level": 71
         },
         "thieving": {
           "value": 314905,
           "level": 61
         },
         "slayer": {
-          "value": 707049,
+          "value": 712044,
           "level": 69
         },
         "farming": {
-          "value": 90826,
-          "level": 48
+          "value": 94205,
+          "level": 49
         },
         "runecrafting": {
           "value": 115794,
           "level": 51
         },
         "hunter": {
-          "value": 535222,
+          "value": 537058,
           "level": 66
         },
         "construction": {
-          "value": 140693,
+          "value": 140713,
           "level": 53
         },
         "sailing": {
@@ -3875,7 +3875,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 98,
+          "value": 100,
           "level": null
         },
         "abyssal_sire": {
@@ -4115,7 +4115,7 @@
           "level": null
         },
         "tombs_of_amascut": {
-          "value": 0,
+          "value": 1,
           "level": null
         },
         "tombs_of_amascut_expert": {
@@ -4637,7 +4637,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1744.70108,
+          "value": 1745.20508,
           "level": null
         },
         "ehb": {
@@ -4645,7 +4645,7 @@
           "level": null
         },
         "overall": {
-          "value": 433454557,
+          "value": 433489837,
           "level": 2350
         },
         "attack": {
@@ -4709,7 +4709,7 @@
           "level": 99
         },
         "herblore": {
-          "value": 12990297,
+          "value": 13025577,
           "level": 98
         },
         "agility": {
@@ -5100,7 +5100,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 785.89325,
+          "value": 786.1887,
           "level": null
         },
         "ehb": {
@@ -5108,7 +5108,7 @@
           "level": null
         },
         "overall": {
-          "value": 287451770,
+          "value": 287491005,
           "level": 2266
         },
         "attack": {
@@ -5152,7 +5152,7 @@
           "level": 90
         },
         "fishing": {
-          "value": 10412753,
+          "value": 10451988,
           "level": 96
         },
         "firemaking": {
@@ -6489,15 +6489,15 @@
       "type": "ultimate",
       "metrics": {
         "ehp": {
-          "value": 772.34316,
+          "value": 772.34322,
           "level": null
         },
         "ehb": {
-          "value": 93.08008000000001,
+          "value": 93.23008000000002,
           "level": null
         },
         "overall": {
-          "value": 148866280,
+          "value": 148878635,
           "level": 2092
         },
         "attack": {
@@ -6513,7 +6513,7 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 17197182,
+          "value": 17199849,
           "level": 99
         },
         "ranged": {
@@ -6525,7 +6525,7 @@
           "level": 74
         },
         "magic": {
-          "value": 10355867,
+          "value": 10365555,
           "level": 96
         },
         "cooking": {
@@ -6677,7 +6677,7 @@
           "level": null
         },
         "barrows_chests": {
-          "value": 1487,
+          "value": 1490,
           "level": null
         },
         "brutus": {
@@ -7415,43 +7415,43 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 1216.54021,
+          "value": 1216.69136,
           "level": null
         },
         "ehb": {
-          "value": 838.9200400000002,
+          "value": 842.1724300000002,
           "level": null
         },
         "overall": {
-          "value": 574291796,
+          "value": 575548745,
           "level": 2376
         },
         "attack": {
-          "value": 18850236,
+          "value": 18852681,
           "level": 99
         },
         "defence": {
-          "value": 17630131,
+          "value": 17674860,
           "level": 99
         },
         "strength": {
-          "value": 50915704,
+          "value": 51301640,
           "level": 99
         },
         "hitpoints": {
-          "value": 77167731,
+          "value": 77486194,
           "level": 99
         },
         "ranged": {
-          "value": 97239281,
+          "value": 97627728,
           "level": 99
         },
         "prayer": {
-          "value": 14197457,
+          "value": 14198249,
           "level": 99
         },
         "magic": {
-          "value": 53912631,
+          "value": 54023350,
           "level": 99
         },
         "cooking": {
@@ -7491,7 +7491,7 @@
           "level": 99
         },
         "agility": {
-          "value": 13264430,
+          "value": 13266915,
           "level": 99
         },
         "thieving": {
@@ -7499,7 +7499,7 @@
           "level": 99
         },
         "slayer": {
-          "value": 25361569,
+          "value": 25364502,
           "level": 99
         },
         "farming": {
@@ -7723,7 +7723,7 @@
           "level": null
         },
         "maggot_king": {
-          "value": 1179,
+          "value": 1208,
           "level": null
         },
         "mimic": {
@@ -7827,7 +7827,7 @@
           "level": null
         },
         "the_fractured_archive": {
-          "value": 85,
+          "value": 93,
           "level": null
         },
         "tzkal_zuk": {
@@ -9267,15 +9267,15 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 1406.88365,
+          "value": 1406.89982,
           "level": null
         },
         "ehb": {
-          "value": 333.22515,
+          "value": 333.99788,
           "level": null
         },
         "overall": {
-          "value": 558311010,
+          "value": 558371951,
           "level": 2376
         },
         "attack": {
@@ -9283,7 +9283,7 @@
           "level": 99
         },
         "defence": {
-          "value": 25131722,
+          "value": 25141927,
           "level": 99
         },
         "strength": {
@@ -9291,7 +9291,7 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 57244688,
+          "value": 57258296,
           "level": 99
         },
         "ranged": {
@@ -9303,7 +9303,7 @@
           "level": 99
         },
         "magic": {
-          "value": 36620602,
+          "value": 36657330,
           "level": 99
         },
         "cooking": {
@@ -9335,7 +9335,7 @@
           "level": 99
         },
         "mining": {
-          "value": 15396492,
+          "value": 15396892,
           "level": 99
         },
         "herblore": {
@@ -9455,7 +9455,7 @@
           "level": null
         },
         "barrows_chests": {
-          "value": 1175,
+          "value": 1192,
           "level": null
         },
         "brutus": {
@@ -10193,19 +10193,19 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 982.46891,
+          "value": 987.3583799999999,
           "level": null
         },
         "ehb": {
-          "value": 474.3168899999999,
+          "value": 477.3168899999999,
           "level": null
         },
         "overall": {
-          "value": 246187316,
-          "level": 2160
+          "value": 247752972,
+          "level": 2161
         },
         "attack": {
-          "value": 13889653,
+          "value": 13896041,
           "level": 99
         },
         "defence": {
@@ -10213,23 +10213,23 @@
           "level": 98
         },
         "strength": {
-          "value": 21924592,
+          "value": 22305377,
           "level": 99
         },
         "hitpoints": {
-          "value": 36056867,
+          "value": 36397441,
           "level": 99
         },
         "ranged": {
-          "value": 41403662,
+          "value": 41960824,
           "level": 99
         },
         "prayer": {
-          "value": 3667701,
+          "value": 3667710,
           "level": 86
         },
         "magic": {
-          "value": 18488955,
+          "value": 18587933,
           "level": 99
         },
         "cooking": {
@@ -10253,7 +10253,7 @@
           "level": 88
         },
         "crafting": {
-          "value": 8267606,
+          "value": 8269996,
           "level": 94
         },
         "smithing": {
@@ -10261,15 +10261,15 @@
           "level": 84
         },
         "mining": {
-          "value": 7743471,
+          "value": 7744466,
           "level": 93
         },
         "herblore": {
-          "value": 7608242,
+          "value": 7609068,
           "level": 93
         },
         "agility": {
-          "value": 1931750,
+          "value": 1932681,
           "level": 79
         },
         "thieving": {
@@ -10277,11 +10277,11 @@
           "level": 78
         },
         "slayer": {
-          "value": 11756574,
-          "level": 97
+          "value": 11910639,
+          "level": 98
         },
         "farming": {
-          "value": 20048288,
+          "value": 20066905,
           "level": 99
         },
         "runecrafting": {
@@ -10289,11 +10289,11 @@
           "level": 82
         },
         "hunter": {
-          "value": 3360565,
+          "value": 3364441,
           "level": 85
         },
         "construction": {
-          "value": 2908050,
+          "value": 2908110,
           "level": 83
         },
         "sailing": {
@@ -10357,7 +10357,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 543,
+          "value": 544,
           "level": null
         },
         "abyssal_sire": {
@@ -10601,7 +10601,7 @@
           "level": null
         },
         "tombs_of_amascut_expert": {
-          "value": 96,
+          "value": 99,
           "level": null
         },
         "the_fractured_archive": {
@@ -10637,7 +10637,7 @@
           "level": null
         },
         "yama": {
-          "value": 579,
+          "value": 615,
           "level": null
         },
         "zalcano": {
@@ -10656,35 +10656,35 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 2208.11782,
+          "value": 2208.16383,
           "level": null
         },
         "ehb": {
-          "value": 1630.45702,
+          "value": 1630.79036,
           "level": null
         },
         "overall": {
-          "value": 774722893,
+          "value": 774781522,
           "level": 2376
         },
         "attack": {
-          "value": 23993340,
+          "value": 23996447,
           "level": 99
         },
         "defence": {
-          "value": 31491712,
+          "value": 31494946,
           "level": 99
         },
         "strength": {
-          "value": 104472801,
+          "value": 104482543,
           "level": 99
         },
         "hitpoints": {
-          "value": 123578481,
+          "value": 123593710,
           "level": 99
         },
         "ranged": {
-          "value": 116016317,
+          "value": 116029652,
           "level": 99
         },
         "prayer": {
@@ -10692,7 +10692,7 @@
           "level": 99
         },
         "magic": {
-          "value": 74721936,
+          "value": 74731252,
           "level": 99
         },
         "cooking": {
@@ -10700,7 +10700,7 @@
           "level": 99
         },
         "woodcutting": {
-          "value": 25179974,
+          "value": 25182516,
           "level": 99
         },
         "fletching": {
@@ -10712,7 +10712,7 @@
           "level": 99
         },
         "firemaking": {
-          "value": 13269113,
+          "value": 13269581,
           "level": 99
         },
         "crafting": {
@@ -10728,15 +10728,15 @@
           "level": 99
         },
         "herblore": {
-          "value": 18413404,
+          "value": 18413690,
           "level": 99
         },
         "agility": {
-          "value": 13865020,
+          "value": 13865040,
           "level": 99
         },
         "thieving": {
-          "value": 15695027,
+          "value": 15696200,
           "level": 99
         },
         "slayer": {
@@ -10744,7 +10744,7 @@
           "level": 99
         },
         "farming": {
-          "value": 27414297,
+          "value": 27414474,
           "level": 99
         },
         "runecrafting": {
@@ -10872,7 +10872,7 @@
           "level": null
         },
         "chambers_of_xeric_challenge_mode": {
-          "value": 397,
+          "value": 398,
           "level": null
         },
         "chaos_elemental": {
@@ -13434,7 +13434,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 728.91707,
+          "value": 730.8828500000001,
           "level": null
         },
         "ehb": {
@@ -13442,8 +13442,8 @@
           "level": null
         },
         "overall": {
-          "value": 142282230,
-          "level": 2131
+          "value": 143077030,
+          "level": 2133
         },
         "attack": {
           "value": 2500891,
@@ -13470,7 +13470,7 @@
           "level": 84
         },
         "magic": {
-          "value": 7788149,
+          "value": 7788487,
           "level": 93
         },
         "cooking": {
@@ -13478,11 +13478,11 @@
           "level": 99
         },
         "woodcutting": {
-          "value": 7218300,
+          "value": 7247093,
           "level": 93
         },
         "fletching": {
-          "value": 2278033,
+          "value": 2327168,
           "level": 81
         },
         "fishing": {
@@ -13490,8 +13490,8 @@
           "level": 87
         },
         "firemaking": {
-          "value": 2239352,
-          "level": 81
+          "value": 2848871,
+          "level": 83
         },
         "crafting": {
           "value": 4581042,
@@ -13506,15 +13506,15 @@
           "level": 86
         },
         "herblore": {
-          "value": 3626085,
+          "value": 3626336,
           "level": 86
         },
         "agility": {
-          "value": 2818759,
+          "value": 2818801,
           "level": 83
         },
         "thieving": {
-          "value": 9208790,
+          "value": 9208810,
           "level": 95
         },
         "slayer": {
@@ -13522,7 +13522,7 @@
           "level": 88
         },
         "farming": {
-          "value": 11417090,
+          "value": 11515292,
           "level": 97
         },
         "runecrafting": {
@@ -13534,7 +13534,7 @@
           "level": 90
         },
         "construction": {
-          "value": 3404781,
+          "value": 3413281,
           "level": 85
         },
         "sailing": {
@@ -13598,7 +13598,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 517,
+          "value": 519,
           "level": null
         },
         "abyssal_sire": {
@@ -13874,7 +13874,7 @@
           "level": null
         },
         "wintertodt": {
-          "value": 89,
+          "value": 118,
           "level": null
         },
         "yama": {
@@ -15749,15 +15749,15 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 367.6871399999999,
+          "value": 367.68975,
           "level": null
         },
         "ehb": {
-          "value": 269.32824,
+          "value": 269.73733,
           "level": null
         },
         "overall": {
-          "value": 156940103,
+          "value": 156968347,
           "level": 2082
         },
         "attack": {
@@ -15773,7 +15773,7 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 23411802,
+          "value": 23421459,
           "level": 99
         },
         "ranged": {
@@ -15785,7 +15785,7 @@
           "level": 85
         },
         "magic": {
-          "value": 17380514,
+          "value": 17395308,
           "level": 99
         },
         "cooking": {
@@ -15821,7 +15821,7 @@
           "level": 91
         },
         "herblore": {
-          "value": 4271195,
+          "value": 4272019,
           "level": 87
         },
         "agility": {
@@ -15837,7 +15837,7 @@
           "level": 94
         },
         "farming": {
-          "value": 6311250,
+          "value": 6314219,
           "level": 91
         },
         "runecrafting": {
@@ -15937,7 +15937,7 @@
           "level": null
         },
         "barrows_chests": {
-          "value": 175,
+          "value": 184,
           "level": null
         },
         "brutus": {
@@ -17601,15 +17601,15 @@
       "type": "ultimate",
       "metrics": {
         "ehp": {
-          "value": 2317.35726,
+          "value": 2317.4522,
           "level": null
         },
         "ehb": {
-          "value": 324.87013,
+          "value": 325.6618,
           "level": null
         },
         "overall": {
-          "value": 472815961,
+          "value": 473137764,
           "level": 2376
         },
         "attack": {
@@ -17617,19 +17617,19 @@
           "level": 99
         },
         "defence": {
-          "value": 17180056,
+          "value": 17201559,
           "level": 99
         },
         "strength": {
-          "value": 44591249,
+          "value": 44734498,
           "level": 99
         },
         "hitpoints": {
-          "value": 48350326,
+          "value": 48431654,
           "level": 99
         },
         "ranged": {
-          "value": 55242058,
+          "value": 55256818,
           "level": 99
         },
         "prayer": {
@@ -17637,11 +17637,11 @@
           "level": 99
         },
         "magic": {
-          "value": 16190526,
+          "value": 16243294,
           "level": 99
         },
         "cooking": {
-          "value": 17275585,
+          "value": 17281045,
           "level": 99
         },
         "woodcutting": {
@@ -17661,7 +17661,7 @@
           "level": 99
         },
         "crafting": {
-          "value": 13531834,
+          "value": 13532051,
           "level": 99
         },
         "smithing": {
@@ -17677,7 +17677,7 @@
           "level": 99
         },
         "agility": {
-          "value": 13480874,
+          "value": 13483112,
           "level": 99
         },
         "thieving": {
@@ -17697,7 +17697,7 @@
           "level": 99
         },
         "hunter": {
-          "value": 18649419,
+          "value": 18649699,
           "level": 99
         },
         "construction": {
@@ -18527,7 +18527,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 718.5992800000001,
+          "value": 718.9950900000001,
           "level": null
         },
         "ehb": {
@@ -18535,7 +18535,7 @@
           "level": null
         },
         "overall": {
-          "value": 158167730,
+          "value": 158235097,
           "level": 2137
         },
         "attack": {
@@ -18563,7 +18563,7 @@
           "level": 81
         },
         "magic": {
-          "value": 13758500,
+          "value": 13758567,
           "level": 99
         },
         "cooking": {
@@ -18587,15 +18587,15 @@
           "level": 85
         },
         "crafting": {
-          "value": 10052816,
+          "value": 10088823,
           "level": 96
         },
         "smithing": {
-          "value": 3880407,
+          "value": 3880536,
           "level": 86
         },
         "mining": {
-          "value": 5655834,
+          "value": 5686998,
           "level": 90
         },
         "herblore": {
@@ -19453,7 +19453,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1487.63018,
+          "value": 1487.65223,
           "level": null
         },
         "ehb": {
@@ -19461,7 +19461,7 @@
           "level": null
         },
         "overall": {
-          "value": 337708580,
+          "value": 337721231,
           "level": 2307
         },
         "attack": {
@@ -19489,7 +19489,7 @@
           "level": 90
         },
         "magic": {
-          "value": 21168923,
+          "value": 21169103,
           "level": 99
         },
         "cooking": {
@@ -19513,7 +19513,7 @@
           "level": 99
         },
         "crafting": {
-          "value": 15819479,
+          "value": 15819699,
           "level": 99
         },
         "smithing": {
@@ -19541,7 +19541,7 @@
           "level": 95
         },
         "farming": {
-          "value": 53891876,
+          "value": 53899327,
           "level": 99
         },
         "runecrafting": {
@@ -19549,7 +19549,7 @@
           "level": 89
         },
         "hunter": {
-          "value": 17903366,
+          "value": 17908166,
           "level": 99
         },
         "construction": {
@@ -23157,7 +23157,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 1419.41109,
+          "value": 1420.76253,
           "level": null
         },
         "ehb": {
@@ -23165,7 +23165,7 @@
           "level": null
         },
         "overall": {
-          "value": 631778942,
+          "value": 632096630,
           "level": 2376
         },
         "attack": {
@@ -23201,7 +23201,7 @@
           "level": 99
         },
         "woodcutting": {
-          "value": 33464294,
+          "value": 33781737,
           "level": 99
         },
         "fletching": {
@@ -23233,7 +23233,7 @@
           "level": 99
         },
         "agility": {
-          "value": 13781307,
+          "value": 13781312,
           "level": 99
         },
         "thieving": {
@@ -23253,7 +23253,7 @@
           "level": 99
         },
         "hunter": {
-          "value": 15133456,
+          "value": 15133696,
           "level": 99
         },
         "construction": {
@@ -23273,15 +23273,15 @@
           "level": null
         },
         "clue_scrolls_all": {
-          "value": 1929,
+          "value": 1938,
           "level": null
         },
         "clue_scrolls_beginner": {
-          "value": 452,
+          "value": 457,
           "level": null
         },
         "clue_scrolls_easy": {
-          "value": 222,
+          "value": 226,
           "level": null
         },
         "clue_scrolls_medium": {
@@ -23321,7 +23321,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 1100,
+          "value": 1101,
           "level": null
         },
         "abyssal_sire": {
@@ -25009,15 +25009,15 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 2154.76154,
+          "value": 2154.95667,
           "level": null
         },
         "ehb": {
-          "value": 646.8907399999999,
+          "value": 648.50185,
           "level": null
         },
         "overall": {
-          "value": 532794322,
+          "value": 533182461,
           "level": 2376
         },
         "attack": {
@@ -25025,15 +25025,15 @@
           "level": 99
         },
         "defence": {
-          "value": 22445288,
+          "value": 22518339,
           "level": 99
         },
         "strength": {
-          "value": 41784318,
+          "value": 41800850,
           "level": 99
         },
         "hitpoints": {
-          "value": 56333416,
+          "value": 56436333,
           "level": 99
         },
         "ranged": {
@@ -25045,7 +25045,7 @@
           "level": 99
         },
         "magic": {
-          "value": 30686190,
+          "value": 30862675,
           "level": 99
         },
         "cooking": {
@@ -25053,7 +25053,7 @@
           "level": 99
         },
         "woodcutting": {
-          "value": 20132908,
+          "value": 20151170,
           "level": 99
         },
         "fletching": {
@@ -25069,7 +25069,7 @@
           "level": 99
         },
         "crafting": {
-          "value": 15882961,
+          "value": 15883058,
           "level": 99
         },
         "smithing": {
@@ -25085,7 +25085,7 @@
           "level": 99
         },
         "agility": {
-          "value": 13233930,
+          "value": 13234693,
           "level": 99
         },
         "thieving": {
@@ -25105,7 +25105,7 @@
           "level": 99
         },
         "hunter": {
-          "value": 15501055,
+          "value": 15501087,
           "level": 99
         },
         "construction": {
@@ -25453,7 +25453,7 @@
           "level": null
         },
         "yama": {
-          "value": 621,
+          "value": 650,
           "level": null
         },
         "zalcano": {
@@ -26398,35 +26398,35 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 1250.50926,
+          "value": 1250.74606,
           "level": null
         },
         "ehb": {
-          "value": 713.1424900000001,
+          "value": 716.04994,
           "level": null
         },
         "overall": {
-          "value": 543856920,
+          "value": 544356093,
           "level": 2376
         },
         "attack": {
-          "value": 27965482,
+          "value": 28024308,
           "level": 99
         },
         "defence": {
-          "value": 18378143,
+          "value": 18409657,
           "level": 99
         },
         "strength": {
-          "value": 57595377,
+          "value": 57646544,
           "level": 99
         },
         "hitpoints": {
-          "value": 61779373,
+          "value": 61903064,
           "level": 99
         },
         "ranged": {
-          "value": 52322505,
+          "value": 52528239,
           "level": 99
         },
         "prayer": {
@@ -26434,7 +26434,7 @@
           "level": 99
         },
         "magic": {
-          "value": 36443929,
+          "value": 36461693,
           "level": 99
         },
         "cooking": {
@@ -26442,7 +26442,7 @@
           "level": 99
         },
         "woodcutting": {
-          "value": 14999835,
+          "value": 15002251,
           "level": 99
         },
         "fletching": {
@@ -26454,7 +26454,7 @@
           "level": 99
         },
         "firemaking": {
-          "value": 13999927,
+          "value": 14000511,
           "level": 99
         },
         "crafting": {
@@ -26466,19 +26466,19 @@
           "level": 99
         },
         "mining": {
-          "value": 13581504,
+          "value": 13581964,
           "level": 99
         },
         "herblore": {
-          "value": 15780035,
+          "value": 15782182,
           "level": 99
         },
         "agility": {
-          "value": 13092524,
+          "value": 13092529,
           "level": 99
         },
         "thieving": {
-          "value": 13280194,
+          "value": 13281733,
           "level": 99
         },
         "slayer": {
@@ -26486,7 +26486,7 @@
           "level": 99
         },
         "farming": {
-          "value": 17036449,
+          "value": 17037655,
           "level": 99
         },
         "runecrafting": {
@@ -26498,7 +26498,7 @@
           "level": 99
         },
         "construction": {
-          "value": 13301645,
+          "value": 13303765,
           "level": 99
         },
         "sailing": {
@@ -26610,7 +26610,7 @@
           "level": null
         },
         "chambers_of_xeric": {
-          "value": 369,
+          "value": 374,
           "level": null
         },
         "chambers_of_xeric_challenge_mode": {
@@ -26666,7 +26666,7 @@
           "level": null
         },
         "giant_mole": {
-          "value": 756,
+          "value": 837,
           "level": null
         },
         "grotesque_guardians": {
@@ -26786,7 +26786,7 @@
           "level": null
         },
         "the_whisperer": {
-          "value": 120,
+          "value": 125,
           "level": null
         },
         "theatre_of_blood": {
@@ -26802,11 +26802,11 @@
           "level": null
         },
         "tombs_of_amascut": {
-          "value": 50,
+          "value": 51,
           "level": null
         },
         "tombs_of_amascut_expert": {
-          "value": 61,
+          "value": 62,
           "level": null
         },
         "the_fractured_archive": {
@@ -31954,19 +31954,19 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1152.28314,
+          "value": 1152.33506,
           "level": null
         },
         "ehb": {
-          "value": 968.31254,
+          "value": 968.42007,
           "level": null
         },
         "overall": {
-          "value": 405562069,
+          "value": 405635146,
           "level": 2188
         },
         "attack": {
-          "value": 27877941,
+          "value": 27880569,
           "level": 99
         },
         "defence": {
@@ -31974,15 +31974,15 @@
           "level": 99
         },
         "strength": {
-          "value": 55375010,
+          "value": 55397950,
           "level": 99
         },
         "hitpoints": {
-          "value": 73960301,
+          "value": 73968827,
           "level": 99
         },
         "ranged": {
-          "value": 92035957,
+          "value": 92035989,
           "level": 99
         },
         "prayer": {
@@ -31990,7 +31990,7 @@
           "level": 90
         },
         "magic": {
-          "value": 27785058,
+          "value": 27787376,
           "level": 99
         },
         "cooking": {
@@ -32014,7 +32014,7 @@
           "level": 99
         },
         "crafting": {
-          "value": 7990217,
+          "value": 7990417,
           "level": 94
         },
         "smithing": {
@@ -32026,7 +32026,7 @@
           "level": 90
         },
         "herblore": {
-          "value": 7820847,
+          "value": 7822032,
           "level": 93
         },
         "agility": {
@@ -32042,7 +32042,7 @@
           "level": 99
         },
         "farming": {
-          "value": 6090834,
+          "value": 6122206,
           "level": 91
         },
         "runecrafting": {
@@ -32050,7 +32050,7 @@
           "level": 85
         },
         "hunter": {
-          "value": 2982508,
+          "value": 2986384,
           "level": 84
         },
         "construction": {
@@ -32278,7 +32278,7 @@
           "level": null
         },
         "phosanis_nightmare": {
-          "value": 175,
+          "value": 176,
           "level": null
         },
         "obor": {
@@ -33343,15 +33343,15 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 698.2473600000001,
+          "value": 698.2658999999999,
           "level": null
         },
         "ehb": {
-          "value": 70.28515,
+          "value": 70.55542,
           "level": null
         },
         "overall": {
-          "value": 251358159,
+          "value": 251398194,
           "level": 2259
         },
         "attack": {
@@ -33363,15 +33363,15 @@
           "level": 99
         },
         "strength": {
-          "value": 18108059,
+          "value": 18117713,
           "level": 99
         },
         "hitpoints": {
-          "value": 19213045,
+          "value": 19223009,
           "level": 99
         },
         "ranged": {
-          "value": 8501739,
+          "value": 8521775,
           "level": 94
         },
         "prayer": {
@@ -33379,7 +33379,7 @@
           "level": 88
         },
         "magic": {
-          "value": 6985484,
+          "value": 6985619,
           "level": 92
         },
         "cooking": {
@@ -33411,7 +33411,7 @@
           "level": 91
         },
         "mining": {
-          "value": 13660970,
+          "value": 13661180,
           "level": 99
         },
         "herblore": {
@@ -33431,7 +33431,7 @@
           "level": 87
         },
         "farming": {
-          "value": 21729204,
+          "value": 21729240,
           "level": 99
         },
         "runecrafting": {
@@ -33747,7 +33747,7 @@
           "level": null
         },
         "tombs_of_amascut": {
-          "value": 0,
+          "value": 1,
           "level": null
         },
         "tombs_of_amascut_expert": {
@@ -37510,7 +37510,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1945.41886,
+          "value": 1946.30667,
           "level": null
         },
         "ehb": {
@@ -37518,7 +37518,7 @@
           "level": null
         },
         "overall": {
-          "value": 490112418,
+          "value": 490208853,
           "level": 2349
         },
         "attack": {
@@ -37570,7 +37570,7 @@
           "level": 97
         },
         "crafting": {
-          "value": 12737360,
+          "value": 12737560,
           "level": 98
         },
         "smithing": {
@@ -37582,7 +37582,7 @@
           "level": 95
         },
         "herblore": {
-          "value": 16868998,
+          "value": 16934683,
           "level": 99
         },
         "agility": {
@@ -37598,7 +37598,7 @@
           "level": 99
         },
         "farming": {
-          "value": 49543610,
+          "value": 49570284,
           "level": 99
         },
         "runecrafting": {
@@ -37606,7 +37606,7 @@
           "level": 93
         },
         "hunter": {
-          "value": 22341427,
+          "value": 22345303,
           "level": 99
         },
         "construction": {
@@ -40751,7 +40751,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1677.08422,
+          "value": 1677.52651,
           "level": null
         },
         "ehb": {
@@ -40759,7 +40759,7 @@
           "level": null
         },
         "overall": {
-          "value": 426639101,
+          "value": 426745251,
           "level": 2356
         },
         "attack": {
@@ -40855,7 +40855,7 @@
           "level": 99
         },
         "sailing": {
-          "value": 11955331,
+          "value": 12061481,
           "level": 98
         },
         "bounty_hunter_hunter": {
@@ -47696,7 +47696,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 316.25317,
+          "value": 316.63148,
           "level": null
         },
         "ehb": {
@@ -47704,8 +47704,8 @@
           "level": null
         },
         "overall": {
-          "value": 105879862,
-          "level": 2072
+          "value": 106092882,
+          "level": 2073
         },
         "attack": {
           "value": 6097649,
@@ -47716,23 +47716,23 @@
           "level": 90
         },
         "strength": {
-          "value": 7980457,
+          "value": 8062405,
           "level": 94
         },
         "hitpoints": {
-          "value": 10447778,
+          "value": 10493827,
           "level": 96
         },
         "ranged": {
-          "value": 6491145,
-          "level": 91
+          "value": 6547533,
+          "level": 92
         },
         "prayer": {
           "value": 3268920,
           "level": 85
         },
         "magic": {
-          "value": 9193450,
+          "value": 9194035,
           "level": 95
         },
         "cooking": {
@@ -47780,7 +47780,7 @@
           "level": 82
         },
         "slayer": {
-          "value": 3121023,
+          "value": 3149073,
           "level": 84
         },
         "farming": {
@@ -50937,19 +50937,19 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 768.1919599999999,
+          "value": 772.5221799999999,
           "level": null
         },
         "ehb": {
-          "value": 77.14763,
+          "value": 77.84208,
           "level": null
         },
         "overall": {
-          "value": 120784213,
-          "level": 2104
+          "value": 121541064,
+          "level": 2106
         },
         "attack": {
-          "value": 9049573,
+          "value": 9049981,
           "level": 95
         },
         "defence": {
@@ -50957,15 +50957,15 @@
           "level": 91
         },
         "strength": {
-          "value": 8001733,
+          "value": 8017643,
           "level": 94
         },
         "hitpoints": {
-          "value": 12362478,
+          "value": 12374042,
           "level": 98
         },
         "ranged": {
-          "value": 10293117,
+          "value": 10304167,
           "level": 96
         },
         "prayer": {
@@ -50973,23 +50973,23 @@
           "level": 85
         },
         "magic": {
-          "value": 6535784,
+          "value": 6567693,
           "level": 92
         },
         "cooking": {
-          "value": 5356414,
+          "value": 5358079,
           "level": 90
         },
         "woodcutting": {
-          "value": 2195392,
+          "value": 2195862,
           "level": 81
         },
         "fletching": {
-          "value": 3306468,
+          "value": 3396196,
           "level": 85
         },
         "fishing": {
-          "value": 3292077,
+          "value": 3293107,
           "level": 85
         },
         "firemaking": {
@@ -50997,23 +50997,23 @@
           "level": 85
         },
         "crafting": {
-          "value": 4392691,
-          "level": 88
+          "value": 4842656,
+          "level": 89
         },
         "smithing": {
-          "value": 4029316,
+          "value": 4030441,
           "level": 87
         },
         "mining": {
-          "value": 3870564,
-          "level": 86
+          "value": 3997552,
+          "level": 87
         },
         "herblore": {
-          "value": 5905026,
+          "value": 5905126,
           "level": 91
         },
         "agility": {
-          "value": 3301640,
+          "value": 3301665,
           "level": 85
         },
         "thieving": {
@@ -51025,15 +51025,15 @@
           "level": 94
         },
         "farming": {
-          "value": 5903783,
+          "value": 5904419,
           "level": 91
         },
         "runecrafting": {
-          "value": 2254642,
+          "value": 2255452,
           "level": 81
         },
         "hunter": {
-          "value": 2423427,
+          "value": 2436895,
           "level": 82
         },
         "construction": {
@@ -51309,7 +51309,7 @@
           "level": null
         },
         "the_corrupted_gauntlet": {
-          "value": 105,
+          "value": 110,
           "level": null
         },
         "the_hueycoatl": {
@@ -56493,7 +56493,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 902.4426399999999,
+          "value": 902.73121,
           "level": null
         },
         "ehb": {
@@ -56501,7 +56501,7 @@
           "level": null
         },
         "overall": {
-          "value": 202495866,
+          "value": 202542154,
           "level": 2204
         },
         "attack": {
@@ -56545,7 +56545,7 @@
           "level": 99
         },
         "fishing": {
-          "value": 8309579,
+          "value": 8355827,
           "level": 94
         },
         "firemaking": {
@@ -56597,7 +56597,7 @@
           "level": 81
         },
         "sailing": {
-          "value": 5209634,
+          "value": 5209674,
           "level": 89
         },
         "bounty_hunter_hunter": {
@@ -57419,19 +57419,19 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1012.11763,
+          "value": 1013.27213,
           "level": null
         },
         "ehb": {
-          "value": 245.75488,
+          "value": 246.42962,
           "level": null
         },
         "overall": {
-          "value": 216345634,
+          "value": 216607341,
           "level": 2201
         },
         "attack": {
-          "value": 10824818,
+          "value": 10833738,
           "level": 97
         },
         "defence": {
@@ -57439,23 +57439,23 @@
           "level": 96
         },
         "strength": {
-          "value": 17435232,
+          "value": 17438376,
           "level": 99
         },
         "hitpoints": {
-          "value": 22988231,
+          "value": 23038333,
           "level": 99
         },
         "ranged": {
-          "value": 23933908,
+          "value": 24071900,
           "level": 99
         },
         "prayer": {
-          "value": 2595460,
+          "value": 2595570,
           "level": 82
         },
         "magic": {
-          "value": 9471496,
+          "value": 9472637,
           "level": 95
         },
         "cooking": {
@@ -57483,15 +57483,15 @@
           "level": 93
         },
         "smithing": {
-          "value": 4903166,
+          "value": 4904166,
           "level": 89
         },
         "mining": {
-          "value": 11052930,
+          "value": 11078308,
           "level": 97
         },
         "herblore": {
-          "value": 3221399,
+          "value": 3231206,
           "level": 84
         },
         "agility": {
@@ -57503,11 +57503,11 @@
           "level": 85
         },
         "slayer": {
-          "value": 8865019,
+          "value": 8888779,
           "level": 95
         },
         "farming": {
-          "value": 14165216,
+          "value": 14165569,
           "level": 99
         },
         "runecrafting": {
@@ -57583,7 +57583,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 752,
+          "value": 753,
           "level": null
         },
         "abyssal_sire": {
@@ -57591,7 +57591,7 @@
           "level": null
         },
         "alchemical_hydra": {
-          "value": 0,
+          "value": 18,
           "level": null
         },
         "amoxliatl": {
@@ -57679,7 +57679,7 @@
           "level": null
         },
         "duke_sucellus": {
-          "value": 141,
+          "value": 143,
           "level": null
         },
         "general_graardor": {
@@ -58345,7 +58345,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 764.59173,
+          "value": 764.6596499999999,
           "level": null
         },
         "ehb": {
@@ -58353,7 +58353,7 @@
           "level": null
         },
         "overall": {
-          "value": 174338772,
+          "value": 174347652,
           "level": 2169
         },
         "attack": {
@@ -58397,7 +58397,7 @@
           "level": 91
         },
         "fishing": {
-          "value": 2912597,
+          "value": 2921477,
           "level": 83
         },
         "firemaking": {
@@ -59734,7 +59734,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 970.4519100000002,
+          "value": 970.5857900000001,
           "level": null
         },
         "ehb": {
@@ -59742,7 +59742,7 @@
           "level": null
         },
         "overall": {
-          "value": 351959990,
+          "value": 352053732,
           "level": 2347
         },
         "attack": {
@@ -59754,11 +59754,11 @@
           "level": 99
         },
         "strength": {
-          "value": 24066415,
+          "value": 24066427,
           "level": 99
         },
         "hitpoints": {
-          "value": 31801242,
+          "value": 31801246,
           "level": 99
         },
         "ranged": {
@@ -59766,11 +59766,11 @@
           "level": 99
         },
         "prayer": {
-          "value": 12358888,
+          "value": 12359031,
           "level": 98
         },
         "magic": {
-          "value": 19932361,
+          "value": 19933194,
           "level": 99
         },
         "cooking": {
@@ -59794,7 +59794,7 @@
           "level": 98
         },
         "crafting": {
-          "value": 12986890,
+          "value": 12987330,
           "level": 98
         },
         "smithing": {
@@ -59806,11 +59806,11 @@
           "level": 98
         },
         "herblore": {
-          "value": 10540748,
+          "value": 10543358,
           "level": 96
         },
         "agility": {
-          "value": 10531209,
+          "value": 10531227,
           "level": 96
         },
         "thieving": {
@@ -59822,7 +59822,7 @@
           "level": 99
         },
         "farming": {
-          "value": 15547172,
+          "value": 15590922,
           "level": 99
         },
         "runecrafting": {
@@ -59830,7 +59830,7 @@
           "level": 91
         },
         "hunter": {
-          "value": 9226162,
+          "value": 9272094,
           "level": 95
         },
         "construction": {
@@ -59898,7 +59898,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 536,
+          "value": 538,
           "level": null
         },
         "abyssal_sire": {
@@ -66679,7 +66679,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1312.34264,
+          "value": 1313.44543,
           "level": null
         },
         "ehb": {
@@ -66687,7 +66687,7 @@
           "level": null
         },
         "overall": {
-          "value": 329823820,
+          "value": 329912558,
           "level": 2214
         },
         "attack": {
@@ -66739,7 +66739,7 @@
           "level": 88
         },
         "crafting": {
-          "value": 7413691,
+          "value": 7424619,
           "level": 93
         },
         "smithing": {
@@ -66747,7 +66747,7 @@
           "level": 86
         },
         "mining": {
-          "value": 6998414,
+          "value": 7006629,
           "level": 92
         },
         "herblore": {
@@ -66771,7 +66771,7 @@
           "level": 95
         },
         "runecrafting": {
-          "value": 1536081,
+          "value": 1605676,
           "level": 77
         },
         "hunter": {
@@ -74550,7 +74550,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 794.43999,
+          "value": 794.45014,
           "level": null
         },
         "ehb": {
@@ -74558,7 +74558,7 @@
           "level": null
         },
         "overall": {
-          "value": 250841480,
+          "value": 250879501,
           "level": 2158
         },
         "attack": {
@@ -74566,19 +74566,19 @@
           "level": 99
         },
         "defence": {
-          "value": 13420092,
+          "value": 13420253,
           "level": 99
         },
         "strength": {
-          "value": 32574945,
+          "value": 32584657,
           "level": 99
         },
         "hitpoints": {
-          "value": 40451966,
+          "value": 40461778,
           "level": 99
         },
         "ranged": {
-          "value": 36077374,
+          "value": 36092878,
           "level": 99
         },
         "prayer": {
@@ -74586,7 +74586,7 @@
           "level": 84
         },
         "magic": {
-          "value": 22852300,
+          "value": 22855107,
           "level": 99
         },
         "cooking": {
@@ -74626,7 +74626,7 @@
           "level": 93
         },
         "agility": {
-          "value": 2358035,
+          "value": 2358040,
           "level": 81
         },
         "thieving": {
@@ -74650,7 +74650,7 @@
           "level": 79
         },
         "construction": {
-          "value": 2927727,
+          "value": 2927747,
           "level": 83
         },
         "sailing": {
@@ -80569,7 +80569,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 600.51739,
+          "value": 601.0720099999999,
           "level": null
         },
         "ehb": {
@@ -80577,11 +80577,11 @@
           "level": null
         },
         "overall": {
-          "value": 127002194,
+          "value": 127115516,
           "level": 2041
         },
         "attack": {
-          "value": 9999985,
+          "value": 10036061,
           "level": 96
         },
         "defence": {
@@ -80593,19 +80593,19 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 16429065,
+          "value": 16455511,
           "level": 99
         },
         "ranged": {
-          "value": 9913714,
+          "value": 9915998,
           "level": 96
         },
         "prayer": {
-          "value": 1444258,
+          "value": 1446856,
           "level": 76
         },
         "magic": {
-          "value": 10846449,
+          "value": 10872850,
           "level": 97
         },
         "cooking": {
@@ -80641,7 +80641,7 @@
           "level": 83
         },
         "herblore": {
-          "value": 2812218,
+          "value": 2812290,
           "level": 83
         },
         "agility": {
@@ -80653,7 +80653,7 @@
           "level": 89
         },
         "slayer": {
-          "value": 6119456,
+          "value": 6138301,
           "level": 91
         },
         "farming": {
@@ -80669,11 +80669,11 @@
           "level": 85
         },
         "construction": {
-          "value": 3025184,
+          "value": 3025584,
           "level": 84
         },
         "sailing": {
-          "value": 358475,
+          "value": 358675,
           "level": 62
         },
         "bounty_hunter_hunter": {
@@ -82421,7 +82421,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 626.5362500000001,
+          "value": 627.0087400000001,
           "level": null
         },
         "ehb": {
@@ -82429,7 +82429,7 @@
           "level": null
         },
         "overall": {
-          "value": 254478100,
+          "value": 255447270,
           "level": 2237
         },
         "attack": {
@@ -82441,15 +82441,15 @@
           "level": 99
         },
         "strength": {
-          "value": 24900009,
+          "value": 25026179,
           "level": 99
         },
         "hitpoints": {
-          "value": 32240157,
+          "value": 32475295,
           "level": 99
         },
         "ranged": {
-          "value": 25289420,
+          "value": 25846663,
           "level": 99
         },
         "prayer": {
@@ -82457,7 +82457,7 @@
           "level": 94
         },
         "magic": {
-          "value": 15487110,
+          "value": 15536169,
           "level": 99
         },
         "cooking": {
@@ -82481,11 +82481,11 @@
           "level": 90
         },
         "crafting": {
-          "value": 7789805,
+          "value": 7790305,
           "level": 93
         },
         "smithing": {
-          "value": 4572334,
+          "value": 4572434,
           "level": 88
         },
         "mining": {
@@ -82493,7 +82493,7 @@
           "level": 92
         },
         "herblore": {
-          "value": 10272123,
+          "value": 10273083,
           "level": 96
         },
         "agility": {
@@ -82585,7 +82585,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 624,
+          "value": 625,
           "level": null
         },
         "abyssal_sire": {
@@ -86125,7 +86125,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 835.7109000000002,
+          "value": 836.3240000000002,
           "level": null
         },
         "ehb": {
@@ -86133,7 +86133,7 @@
           "level": null
         },
         "overall": {
-          "value": 274830756,
+          "value": 274919719,
           "level": 2294
         },
         "attack": {
@@ -86161,11 +86161,11 @@
           "level": 92
         },
         "magic": {
-          "value": 12757034,
+          "value": 12757064,
           "level": 98
         },
         "cooking": {
-          "value": 15527834,
+          "value": 15531089,
           "level": 99
         },
         "woodcutting": {
@@ -86177,7 +86177,7 @@
           "level": 90
         },
         "fishing": {
-          "value": 12885304,
+          "value": 12965480,
           "level": 98
         },
         "firemaking": {
@@ -86197,7 +86197,7 @@
           "level": 98
         },
         "herblore": {
-          "value": 8378625,
+          "value": 8380035,
           "level": 94
         },
         "agility": {
@@ -86225,7 +86225,7 @@
           "level": 92
         },
         "construction": {
-          "value": 7746109,
+          "value": 7750201,
           "level": 93
         },
         "sailing": {
@@ -86289,7 +86289,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 472,
+          "value": 473,
           "level": null
         },
         "abyssal_sire": {
@@ -86489,7 +86489,7 @@
           "level": null
         },
         "tempoross": {
-          "value": 165,
+          "value": 175,
           "level": null
         },
         "the_gauntlet": {
@@ -91681,7 +91681,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 443.06042,
+          "value": 443.23191,
           "level": null
         },
         "ehb": {
@@ -91689,27 +91689,27 @@
           "level": null
         },
         "overall": {
-          "value": 198100373,
+          "value": 198187815,
           "level": 2154
         },
         "attack": {
-          "value": 19415932,
+          "value": 19425538,
           "level": 99
         },
         "defence": {
-          "value": 13375919,
+          "value": 13385525,
           "level": 99
         },
         "strength": {
-          "value": 16485636,
+          "value": 16495241,
           "level": 99
         },
         "hitpoints": {
-          "value": 27603109,
+          "value": 27621482,
           "level": 99
         },
         "ranged": {
-          "value": 20886398,
+          "value": 20912717,
           "level": 99
         },
         "prayer": {
@@ -91717,7 +91717,7 @@
           "level": 88
         },
         "magic": {
-          "value": 17702208,
+          "value": 17702296,
           "level": 99
         },
         "cooking": {
@@ -91765,7 +91765,7 @@
           "level": 86
         },
         "slayer": {
-          "value": 12663808,
+          "value": 12677653,
           "level": 98
         },
         "farming": {
@@ -95848,7 +95848,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 902.7282799999999,
+          "value": 902.7288799999999,
           "level": null
         },
         "ehb": {
@@ -95856,7 +95856,7 @@
           "level": null
         },
         "overall": {
-          "value": 189879472,
+          "value": 190357278,
           "level": 2209
         },
         "attack": {
@@ -95864,7 +95864,7 @@
           "level": 92
         },
         "defence": {
-          "value": 11274827,
+          "value": 11633353,
           "level": 97
         },
         "strength": {
@@ -95872,7 +95872,7 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 16490576,
+          "value": 16609856,
           "level": 99
         },
         "ranged": {
@@ -109275,7 +109275,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 608.6204099999999,
+          "value": 608.69557,
           "level": null
         },
         "ehb": {
@@ -109283,7 +109283,7 @@
           "level": null
         },
         "overall": {
-          "value": 122915746,
+          "value": 123046673,
           "level": 2009
         },
         "attack": {
@@ -109299,11 +109299,11 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 12911353,
+          "value": 12944031,
           "level": 98
         },
         "ranged": {
-          "value": 4434145,
+          "value": 4532394,
           "level": 88
         },
         "prayer": {
@@ -112053,15 +112053,15 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 421.39017,
+          "value": 421.77243,
           "level": null
         },
         "ehb": {
-          "value": 56.20639,
+          "value": 56.58874,
           "level": null
         },
         "overall": {
-          "value": 147640459,
+          "value": 147768955,
           "level": 2118
         },
         "attack": {
@@ -112073,15 +112073,15 @@
           "level": 99
         },
         "strength": {
-          "value": 15655954,
+          "value": 15657582,
           "level": 99
         },
         "hitpoints": {
-          "value": 18136881,
+          "value": 18157361,
           "level": 99
         },
         "ranged": {
-          "value": 6566610,
+          "value": 6618434,
           "level": 92
         },
         "prayer": {
@@ -112089,7 +112089,7 @@
           "level": 80
         },
         "magic": {
-          "value": 7283036,
+          "value": 7290343,
           "level": 93
         },
         "cooking": {
@@ -112113,7 +112113,7 @@
           "level": 85
         },
         "crafting": {
-          "value": 4869924,
+          "value": 4879284,
           "level": 89
         },
         "smithing": {
@@ -112121,11 +112121,11 @@
           "level": 83
         },
         "mining": {
-          "value": 8060945,
+          "value": 8098822,
           "level": 94
         },
         "herblore": {
-          "value": 2427884,
+          "value": 2427904,
           "level": 82
         },
         "agility": {
@@ -112489,7 +112489,7 @@
           "level": null
         },
         "vorkath": {
-          "value": 0,
+          "value": 13,
           "level": null
         },
         "wintertodt": {
@@ -114831,7 +114831,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 239.78617,
+          "value": 239.89775,
           "level": null
         },
         "ehb": {
@@ -114839,7 +114839,7 @@
           "level": null
         },
         "overall": {
-          "value": 69639226,
+          "value": 69737456,
           "level": 1947
         },
         "attack": {
@@ -114871,7 +114871,7 @@
           "level": 85
         },
         "cooking": {
-          "value": 5174856,
+          "value": 5273086,
           "level": 89
         },
         "woodcutting": {
@@ -115294,7 +115294,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 369.03679,
+          "value": 369.1596,
           "level": null
         },
         "ehb": {
@@ -115302,7 +115302,7 @@
           "level": null
         },
         "overall": {
-          "value": 65370755,
+          "value": 65384152,
           "level": 1882
         },
         "attack": {
@@ -115330,7 +115330,7 @@
           "level": 74
         },
         "magic": {
-          "value": 2844830,
+          "value": 2844878,
           "level": 83
         },
         "cooking": {
@@ -115362,7 +115362,7 @@
           "level": 73
         },
         "mining": {
-          "value": 7254527,
+          "value": 7267876,
           "level": 93
         },
         "herblore": {
@@ -122702,7 +122702,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 421.41639,
+          "value": 421.8404,
           "level": null
         },
         "ehb": {
@@ -122710,27 +122710,27 @@
           "level": null
         },
         "overall": {
-          "value": 77483089,
+          "value": 77579896,
           "level": 1938
         },
         "attack": {
-          "value": 3225138,
+          "value": 3231999,
           "level": 84
         },
         "defence": {
-          "value": 5632424,
+          "value": 5639286,
           "level": 90
         },
         "strength": {
-          "value": 9572202,
+          "value": 9589643,
           "level": 95
         },
         "hitpoints": {
-          "value": 10924635,
+          "value": 10944385,
           "level": 97
         },
         "ranged": {
-          "value": 6389054,
+          "value": 6417177,
           "level": 91
         },
         "prayer": {
@@ -122738,11 +122738,11 @@
           "level": 77
         },
         "magic": {
-          "value": 7370908,
+          "value": 7370968,
           "level": 93
         },
         "cooking": {
-          "value": 2769206,
+          "value": 2772006,
           "level": 83
         },
         "woodcutting": {
@@ -122786,7 +122786,7 @@
           "level": 73
         },
         "slayer": {
-          "value": 4263071,
+          "value": 4277981,
           "level": 87
         },
         "farming": {
@@ -137518,19 +137518,19 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 312.98993,
+          "value": 314.53101,
           "level": null
         },
         "ehb": {
-          "value": 27.51286,
+          "value": 27.53286,
           "level": null
         },
         "overall": {
-          "value": 51354862,
-          "level": 1851
+          "value": 51673114,
+          "level": 1855
         },
         "attack": {
-          "value": 2298818,
+          "value": 2299898,
           "level": 81
         },
         "defence": {
@@ -137538,31 +137538,31 @@
           "level": 76
         },
         "strength": {
-          "value": 3663776,
+          "value": 3667344,
           "level": 86
         },
         "hitpoints": {
-          "value": 3422413,
+          "value": 3423963,
           "level": 85
         },
         "ranged": {
-          "value": 1547665,
+          "value": 1547677,
           "level": 77
         },
         "prayer": {
-          "value": 1366776,
+          "value": 1366794,
           "level": 76
         },
         "magic": {
-          "value": 2536041,
+          "value": 2541489,
           "level": 82
         },
         "cooking": {
-          "value": 1371795,
+          "value": 1377395,
           "level": 76
         },
         "woodcutting": {
-          "value": 1297393,
+          "value": 1297718,
           "level": 75
         },
         "fletching": {
@@ -137574,7 +137574,7 @@
           "level": 71
         },
         "firemaking": {
-          "value": 1223612,
+          "value": 1223814,
           "level": 75
         },
         "crafting": {
@@ -137590,11 +137590,11 @@
           "level": 74
         },
         "herblore": {
-          "value": 2150459,
-          "level": 80
+          "value": 2196086,
+          "level": 81
         },
         "agility": {
-          "value": 1319467,
+          "value": 1319505,
           "level": 75
         },
         "thieving": {
@@ -137606,7 +137606,7 @@
           "level": 75
         },
         "farming": {
-          "value": 13717962,
+          "value": 13767445,
           "level": 99
         },
         "runecrafting": {
@@ -137614,12 +137614,12 @@
           "level": 66
         },
         "hunter": {
-          "value": 1564321,
+          "value": 1565073,
           "level": 77
         },
         "construction": {
-          "value": 794698,
-          "level": 70
+          "value": 999247,
+          "level": 73
         },
         "sailing": {
           "value": 513936,
@@ -137682,7 +137682,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 159,
+          "value": 163,
           "level": null
         },
         "abyssal_sire": {
@@ -137794,7 +137794,7 @@
           "level": null
         },
         "hespori": {
-          "value": 80,
+          "value": 81,
           "level": null
         },
         "kalphite_queen": {
@@ -138444,7 +138444,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 1060.05887,
+          "value": 1060.57443,
           "level": null
         },
         "ehb": {
@@ -138452,8 +138452,8 @@
           "level": null
         },
         "overall": {
-          "value": 252949836,
-          "level": 2208
+          "value": 253071532,
+          "level": 2209
         },
         "attack": {
           "value": 14175555,
@@ -138476,11 +138476,11 @@
           "level": 99
         },
         "prayer": {
-          "value": 4150596,
+          "value": 4150641,
           "level": 87
         },
         "magic": {
-          "value": 19098350,
+          "value": 19098557,
           "level": 99
         },
         "cooking": {
@@ -138492,7 +138492,7 @@
           "level": 90
         },
         "fletching": {
-          "value": 4003674,
+          "value": 4003746,
           "level": 87
         },
         "fishing": {
@@ -138516,7 +138516,7 @@
           "level": 85
         },
         "herblore": {
-          "value": 8964689,
+          "value": 8965839,
           "level": 95
         },
         "agility": {
@@ -138540,8 +138540,8 @@
           "level": 88
         },
         "hunter": {
-          "value": 6469037,
-          "level": 91
+          "value": 6589259,
+          "level": 92
         },
         "construction": {
           "value": 13078483,
@@ -142148,7 +142148,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 168.00307,
+          "value": 168.37483,
           "level": null
         },
         "ehb": {
@@ -142156,23 +142156,23 @@
           "level": null
         },
         "overall": {
-          "value": 17520577,
-          "level": 1593
+          "value": 17579630,
+          "level": 1595
         },
         "attack": {
-          "value": 497289,
+          "value": 510288,
           "level": 66
         },
         "defence": {
-          "value": 251364,
-          "level": 59
+          "value": 273832,
+          "level": 60
         },
         "strength": {
-          "value": 747742,
+          "value": 747798,
           "level": 70
         },
         "hitpoints": {
-          "value": 592060,
+          "value": 603867,
           "level": 67
         },
         "ranged": {
@@ -142184,7 +142184,7 @@
           "level": 54
         },
         "magic": {
-          "value": 569585,
+          "value": 569759,
           "level": 67
         },
         "cooking": {
@@ -142220,7 +142220,7 @@
           "level": 70
         },
         "herblore": {
-          "value": 780186,
+          "value": 785186,
           "level": 70
         },
         "agility": {
@@ -142232,11 +142232,11 @@
           "level": 75
         },
         "slayer": {
-          "value": 99899,
-          "level": 49
+          "value": 101649,
+          "level": 50
         },
         "farming": {
-          "value": 2990044,
+          "value": 2994843,
           "level": 84
         },
         "runecrafting": {
@@ -142312,7 +142312,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 94,
+          "value": 97,
           "level": null
         },
         "abyssal_sire": {
@@ -145389,7 +145389,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 431.5197,
+          "value": 432.95728,
           "level": null
         },
         "ehb": {
@@ -145397,7 +145397,7 @@
           "level": null
         },
         "overall": {
-          "value": 175590895,
+          "value": 175757916,
           "level": 2121
         },
         "attack": {
@@ -145425,7 +145425,7 @@
           "level": 82
         },
         "magic": {
-          "value": 16920545,
+          "value": 16925285,
           "level": 99
         },
         "cooking": {
@@ -145433,7 +145433,7 @@
           "level": 84
         },
         "woodcutting": {
-          "value": 6094070,
+          "value": 6094526,
           "level": 91
         },
         "fletching": {
@@ -145449,7 +145449,7 @@
           "level": 82
         },
         "crafting": {
-          "value": 2233531,
+          "value": 2245492,
           "level": 81
         },
         "smithing": {
@@ -145457,7 +145457,7 @@
           "level": 83
         },
         "mining": {
-          "value": 2435487,
+          "value": 2443477,
           "level": 82
         },
         "herblore": {
@@ -145481,7 +145481,7 @@
           "level": 95
         },
         "runecrafting": {
-          "value": 4025118,
+          "value": 4166992,
           "level": 87
         },
         "hunter": {
@@ -145545,7 +145545,7 @@
           "level": null
         },
         "guardians_of_the_rift": {
-          "value": 479,
+          "value": 489,
           "level": null
         },
         "colosseum_glory": {
@@ -145553,7 +145553,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 423,
+          "value": 424,
           "level": null
         },
         "abyssal_sire": {
@@ -149093,15 +149093,15 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 1537.92564,
+          "value": 1537.95841,
           "level": null
         },
         "ehb": {
-          "value": 1278.91199,
+          "value": 1282.04554,
           "level": null
         },
         "overall": {
-          "value": 756415106,
+          "value": 757447017,
           "level": 2376
         },
         "attack": {
@@ -149109,19 +149109,19 @@
           "level": 99
         },
         "defence": {
-          "value": 27853523,
+          "value": 27865083,
           "level": 99
         },
         "strength": {
-          "value": 79715242,
+          "value": 80083700,
           "level": 99
         },
         "hitpoints": {
-          "value": 108439175,
+          "value": 108706396,
           "level": 99
         },
         "ranged": {
-          "value": 94410129,
+          "value": 94718911,
           "level": 99
         },
         "prayer": {
@@ -149129,7 +149129,7 @@
           "level": 99
         },
         "magic": {
-          "value": 57814432,
+          "value": 57889832,
           "level": 99
         },
         "cooking": {
@@ -149169,7 +149169,7 @@
           "level": 99
         },
         "agility": {
-          "value": 13605630,
+          "value": 13606120,
           "level": 99
         },
         "thieving": {
@@ -149505,7 +149505,7 @@
           "level": null
         },
         "the_fractured_archive": {
-          "value": 302,
+          "value": 310,
           "level": null
         },
         "tzkal_zuk": {
@@ -149545,7 +149545,7 @@
           "level": null
         },
         "zulrah": {
-          "value": 1610,
+          "value": 1649,
           "level": null
         }
       }
@@ -169465,7 +169465,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 3788.26529,
+          "value": 3789.22543,
           "level": null
         },
         "ehb": {
@@ -169473,11 +169473,11 @@
           "level": null
         },
         "overall": {
-          "value": 1373226998,
+          "value": 1373533161,
           "level": 2376
         },
         "attack": {
-          "value": 116468524,
+          "value": 116563660,
           "level": 99
         },
         "defence": {
@@ -169501,7 +169501,7 @@
           "level": 99
         },
         "magic": {
-          "value": 101525691,
+          "value": 101649233,
           "level": 99
         },
         "cooking": {
@@ -169549,7 +169549,7 @@
           "level": 99
         },
         "slayer": {
-          "value": 96464908,
+          "value": 96552393,
           "level": 99
         },
         "farming": {
@@ -172243,7 +172243,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 2389.84599,
+          "value": 2390.13008,
           "level": null
         },
         "ehb": {
@@ -172251,7 +172251,7 @@
           "level": null
         },
         "overall": {
-          "value": 650629326,
+          "value": 651215718,
           "level": 2376
         },
         "attack": {
@@ -172259,7 +172259,7 @@
           "level": 99
         },
         "defence": {
-          "value": 22772398,
+          "value": 22773292,
           "level": 99
         },
         "strength": {
@@ -172267,11 +172267,11 @@
           "level": 99
         },
         "hitpoints": {
-          "value": 76746288,
+          "value": 76891149,
           "level": 99
         },
         "ranged": {
-          "value": 75239151,
+          "value": 75649585,
           "level": 99
         },
         "prayer": {
@@ -172279,7 +172279,7 @@
           "level": 99
         },
         "magic": {
-          "value": 46331043,
+          "value": 46359794,
           "level": 99
         },
         "cooking": {
@@ -172315,7 +172315,7 @@
           "level": 99
         },
         "herblore": {
-          "value": 24464544,
+          "value": 24465996,
           "level": 99
         },
         "agility": {
@@ -175947,7 +175947,7 @@
       "type": "ultimate",
       "metrics": {
         "ehp": {
-          "value": 171.8339,
+          "value": 172.09047,
           "level": null
         },
         "ehb": {
@@ -175955,8 +175955,8 @@
           "level": null
         },
         "overall": {
-          "value": 33635932,
-          "level": 1271
+          "value": 33700477,
+          "level": 1272
         },
         "attack": {
           "value": 53088,
@@ -175983,7 +175983,7 @@
           "level": 65
         },
         "magic": {
-          "value": 640641,
+          "value": 652601,
           "level": 68
         },
         "cooking": {
@@ -176051,8 +176051,8 @@
           "level": 71
         },
         "sailing": {
-          "value": 1077851,
-          "level": 73
+          "value": 1130436,
+          "level": 74
         },
         "bounty_hunter_hunter": {
           "value": 0,
@@ -176111,7 +176111,7 @@
           "level": null
         },
         "collections_logged": {
-          "value": 52,
+          "value": 53,
           "level": null
         },
         "abyssal_sire": {
@@ -177336,7 +177336,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 308.36205,
+          "value": 308.6432599999999,
           "level": null
         },
         "ehb": {
@@ -177344,7 +177344,7 @@
           "level": null
         },
         "overall": {
-          "value": 114125382,
+          "value": 114277320,
           "level": 2063
         },
         "attack": {
@@ -177356,23 +177356,23 @@
           "level": 90
         },
         "strength": {
-          "value": 13239837,
+          "value": 13239909,
           "level": 99
         },
         "hitpoints": {
-          "value": 13538696,
+          "value": 13561220,
           "level": 99
         },
         "ranged": {
-          "value": 6567297,
+          "value": 6567789,
           "level": 92
         },
         "prayer": {
-          "value": 2469757,
+          "value": 2472025,
           "level": 82
         },
         "magic": {
-          "value": 7401797,
+          "value": 7469603,
           "level": 93
         },
         "cooking": {
@@ -177408,7 +177408,7 @@
           "level": 83
         },
         "herblore": {
-          "value": 2435305,
+          "value": 2435655,
           "level": 82
         },
         "agility": {
@@ -177420,7 +177420,7 @@
           "level": 81
         },
         "slayer": {
-          "value": 5164013,
+          "value": 5180544,
           "level": 89
         },
         "farming": {
@@ -177432,7 +177432,7 @@
           "level": 77
         },
         "hunter": {
-          "value": 3410451,
+          "value": 3452346,
           "level": 85
         },
         "construction": {
@@ -177452,7 +177452,7 @@
           "level": null
         },
         "clue_scrolls_all": {
-          "value": 590,
+          "value": 591,
           "level": null
         },
         "clue_scrolls_beginner": {
@@ -177468,7 +177468,7 @@
           "level": null
         },
         "clue_scrolls_hard": {
-          "value": 318,
+          "value": 319,
           "level": null
         },
         "clue_scrolls_elite": {
@@ -188911,7 +188911,7 @@
       "type": "ironman",
       "metrics": {
         "ehp": {
-          "value": 365.20923,
+          "value": 365.5044000000001,
           "level": null
         },
         "ehb": {
@@ -188919,7 +188919,7 @@
           "level": null
         },
         "overall": {
-          "value": 60710319,
+          "value": 60769644,
           "level": 1796
         },
         "attack": {
@@ -188955,11 +188955,11 @@
           "level": 88
         },
         "woodcutting": {
-          "value": 2111523,
+          "value": 2164548,
           "level": 80
         },
         "fletching": {
-          "value": 725007,
+          "value": 731307,
           "level": 69
         },
         "fishing": {
@@ -190300,7 +190300,7 @@
       "type": "regular",
       "metrics": {
         "ehp": {
-          "value": 178.75207,
+          "value": 179.3086,
           "level": null
         },
         "ehb": {
@@ -190308,27 +190308,27 @@
           "level": null
         },
         "overall": {
-          "value": 75980145,
-          "level": 1892
+          "value": 76219112,
+          "level": 1893
         },
         "attack": {
-          "value": 6490657,
-          "level": 91
+          "value": 6519884,
+          "level": 92
         },
         "defence": {
-          "value": 3137466,
+          "value": 3184736,
           "level": 84
         },
         "strength": {
-          "value": 9686388,
+          "value": 9715615,
           "level": 96
         },
         "hitpoints": {
-          "value": 9962623,
+          "value": 10016915,
           "level": 96
         },
         "ranged": {
-          "value": 7506786,
+          "value": 7509958,
           "level": 93
         },
         "prayer": {
@@ -190336,7 +190336,7 @@
           "level": 77
         },
         "magic": {
-          "value": 3784509,
+          "value": 3817951,
           "level": 86
         },
         "cooking": {
@@ -190372,7 +190372,7 @@
           "level": 75
         },
         "herblore": {
-          "value": 1156278,
+          "value": 1156810,
           "level": 74
         },
         "agility": {
@@ -190384,7 +190384,7 @@
           "level": 74
         },
         "slayer": {
-          "value": 2820606,
+          "value": 2862411,
           "level": 83
         },
         "farming": {
